@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="utf-8">
+<title>shark-studio IT PERFORMANCE</title>
+<meta name="claude:search" content="Онлайн-платформа Shark Studio для изучения Frontend-разработки на кыргызском языке: 3 месяца, 12 недель, HTML/CSS, JavaScript и React JS. Ученик видит программу по неделям, отмечает пройденные уроки и следит за прогрессом. Тёмный интерфейс с переключением на светлую тему, похож на Udemy или Stepik.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0d0d12;--card:#14141b;--line:#23232d;--txt:#f3f3f6;--mut:#8b8b98;--green:#1a8c4e;--c1:#ff7a45;--c2:#fadb14;--c3:#5ad1ff;--c4:#a78bfa;--chip:#1d1d27;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f6f9;--card:#fff;--line:#e4e4ea;--txt:#15151b;--mut:#6b6b78;--chip:#efeff4}}
+:root[data-theme="light"]{--bg:#f6f6f9;--card:#fff;--line:#e4e4ea;--txt:#15151b;--mut:#6b6b78;--chip:#efeff4}
+:root[data-theme="dark"]{--bg:#0d0d12;--card:#14141b;--line:#23232d;--txt:#f3f3f6;--mut:#8b8b98;--chip:#1d1d27}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.35}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.logo b{display:grid;place-items:center;width:38px;height:38px;background:linear-gradient(135deg,#0e7490,#22b8cf);border-radius:11px}.logo .sk{width:30px;height:30px}.ic{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;flex:none}.stats svg{color:#2ecc71;margin-right:6px}.stats span::before{content:none!important}.ib button{display:grid;place-items:center}.ib button.ad{display:block}.ib .ic{width:20px;height:20px}.num .ic{width:18px;height:18px}.chev .ic,.ar .ic{width:20px;height:20px}.pl .ic{width:22px;height:22px}.extra .ic{width:30px;height:30px}.badge .ic{width:14px;height:14px;vertical-align:-.15em}.meta .ic{width:15px;height:15px;vertical-align:-.2em;margin-right:2px}.btn .ic{width:16px;height:16px}.lock .ic{width:16px;height:16px;margin-right:4px}.note .ic{width:16px;height:16px;margin-right:4px}.hd .btn .ic{width:16px;height:16px}
+.ib{display:flex;gap:10px}
+.ib button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:18px;cursor:pointer}
+main{max-width:760px;margin:0 auto;padding:24px 22px 60px}
+.hero{border:1px solid var(--line);border-radius:30px;padding:32px 28px;background:radial-gradient(120% 90% at 20% 0,rgba(26,140,78,.22),var(--card) 70%)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.tag{padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px;background:var(--chip)}
+.hero h1{font-size:38px;line-height:1.1}
+.hero .sub{color:var(--mut);font-size:22px;font-weight:600;margin:8px 0 20px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 20px;color:var(--mut);font-size:17px}
+.stats span::before{content:"▢ ";color:#2ecc71}
+.pr{display:flex;justify-content:space-between;color:var(--mut);margin:22px 0 8px;font-size:15px}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#2ecc71;transition:width .3s}
+.start{margin-top:22px;width:100%;display:flex;align-items:center;gap:14px;padding:16px;border:0;border-radius:18px;background:var(--green);color:#fff;font:600 16px inherit;cursor:pointer}
+.start .pl{width:56px;height:56px;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:20px}
+.start .ar{margin-left:auto;font-size:22px}
+.pills{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 40px}
+.pill{display:flex;align-items:center;gap:10px;padding:14px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--txt);font:600 17px inherit;cursor:pointer;text-decoration:none}
+.pill span{color:var(--mut);font-weight:500}.dot{width:12px;height:12px;border-radius:50%}
+.mh{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:16px;margin:46px 0 22px}
+.mh .n{font-size:68px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:2px var(--line)}
+.mh small{display:block;font-weight:700;font-size:18px}.mh h2{font-size:32px}
+.wk{border:1px solid var(--line);background:var(--card);border-radius:26px;padding:22px 18px;margin-bottom:20px}
+.wk small{color:var(--mut);font-weight:700;margin-left:10px}.wk h3{font-size:20px;margin:2px 0 14px 10px}
+.ls{display:flex;align-items:center;gap:14px;width:100%;padding:12px 10px;border:0;background:none;color:var(--txt);text-align:left;font:inherit;cursor:pointer;border-radius:14px}
+.ls:hover{background:var(--chip)}
+.num{flex:none;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-weight:800;font-size:18px;color:#1b1b1b}
+.ls .t{font-size:18px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:14px;margin-top:4px;align-items:center}
+.badge{padding:2px 10px;border-radius:999px;font-weight:700;font-size:13px}
+.ex{background:#4a3a0c;color:#ffd24a}.pj{background:#25214a;color:#b7a8ff}
+:root[data-theme="light"] .ex{background:#fff1c2;color:#8a6100}:root[data-theme="light"] .pj{background:#e8e4ff;color:#4b3bb0}
+.chev{margin-left:auto;color:var(--mut);font-size:20px}
+.ls.done .num{background:#2ecc71!important;color:#fff}.ls.done .t{text-decoration:line-through;opacity:.6}
+.extra{display:flex;align-items:center;gap:16px;margin:56px 0 18px;flex-wrap:wrap}
+.extra .ic{width:68px;height:68px;border-radius:18px;background:#2a2412;display:grid;place-items:center;font-size:28px;color:#ffd24a}
+.extra h2{font-size:30px}.extra p{color:var(--mut);max-width:420px}
+.lock{margin-left:auto;padding:12px 18px;border-radius:999px;background:var(--chip);font-weight:700}
+.note{border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:18px}
+.lk{opacity:.7;cursor:default}.lk .num{background:var(--chip);color:var(--mut)}
+.wk h3.d{display:flex;align-items:center;gap:10px}
+@media(max-width:480px){.hero h1{font-size:32px}main{padding:18px 16px}}
+
+.ov{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:auto;display:none;padding:calc(24px + env(safe-area-inset-top,0px)) 18px 40px}
+.ov.on{display:block}.box{max-width:460px;margin:30px auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px 22px}
+.wide{max-width:820px}.box h2{font-size:26px;margin-bottom:6px}.box p.s{color:var(--mut);margin-bottom:16px}
+.tabs{display:flex;gap:6px;background:var(--chip);border-radius:14px;padding:4px;margin:14px 0}
+.tabs button{flex:1;padding:10px;border:0;border-radius:11px;background:none;color:var(--mut);font:600 15px inherit;cursor:pointer}
+.tabs button.on{background:var(--card);color:var(--txt)}
+input,textarea,select{width:100%;padding:13px 14px;margin:6px 0;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font:16px inherit}
+textarea{min-height:90px;resize:vertical}
+.btn{display:inline-block;padding:13px 18px;border:0;border-radius:12px;background:var(--green);color:#fff;font:600 16px inherit;cursor:pointer}
+.btn.w{width:100%;margin-top:10px}.btn.g{background:var(--chip);color:var(--txt)}.btn.r{background:#7a1f1f;color:#fff}.btn.s{padding:7px 12px;font-size:13px}
+.err{color:#ff6b6b;font-size:14px;min-height:20px;margin-top:6px}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line)}.row .g1{flex:1;min-width:150px}
+.row small{color:var(--mut);display:block}
+.pc{border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;background:var(--bg)}.pc b{display:block;margin-bottom:6px}
+.pc pre{white-space:pre-wrap;font:14px/1.45 inherit;color:var(--mut);margin-bottom:10px}
+.chk{display:flex;gap:10px;align-items:center;padding:8px 0}.chk input{width:20px;height:20px;margin:0}
+.user{color:var(--mut);font-size:14px;margin-right:4px;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ib button.ad{width:auto;padding:0 14px;font-size:14px;font-weight:700;border-radius:23px}
+.ls.lk.open{opacity:1;cursor:pointer}.ls.lk.open .num{background:var(--c1);color:#1b1b1b}
+
+.cb{margin:12px 0}.cd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;min-height:130px;line-height:1.45}
+.pv{display:none;width:100%;height:200px;margin-top:8px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.box h4{margin:16px 0 6px;font-size:18px}.box p{margin:8px 0}.box code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.92em}
+.con{background:#07090c;color:#c9d1d9;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:12px;padding:12px;height:340px;overflow:auto;margin-bottom:8px;word-break:break-word}
+#ci{font-family:ui-monospace,Menlo,Consolas,monospace;background:#07090c;color:#2ecc71}
+body.lock{overflow:hidden}
+.ls.lkd{opacity:.6}#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:#222;color:#fff;padding:12px 18px;border-radius:14px;z-index:90;opacity:0;pointer-events:none;transition:.25s;max-width:90%;text-align:center}#toast.on{opacity:1;transform:translateX(-50%)}
+.po{display:none;background:#07090c;color:#c9d1d9;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:10px 12px;border-radius:12px;margin-top:8px;white-space:pre-wrap;max-height:240px;overflow:auto}.stdin{margin:8px 0;font-size:14px}
+.sup{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.sup .fab{width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(135deg,#0e7490,#22b8cf);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.sup .fab svg{width:26px;height:26px}
+.sup .pn{display:none;width:260px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.sup.on .pn{display:block}.sup .pn b{display:block;margin-bottom:4px}.sup .pn small{color:var(--mut);display:block;margin-bottom:10px}
+.sup .pn a{display:flex;align-items:center;gap:10px;padding:11px 12px;margin-top:8px;border-radius:12px;color:#fff;text-decoration:none;font-weight:600}
+.sup .pn a svg{width:20px;height:20px;flex:none}.sup .wa{background:#1fa855}.sup .tg{background:#229ed9}
+</style>
+</head>
+<body>
+<header><div class="logo"><b><svg class="sk" viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M4 29C9 22 17 20 25 20L28 9L33 21C37 22 41 19 44 14L42 25L45 35C40 32 36 31 32 31C24 36 12 35 4 29Z"/><path fill="#fff" opacity=".85" d="M18 30L15 39L25 32Z"/><circle cx="11" cy="26" r="1.5" fill="#0e7490"/><path d="M16 25l1 4M19 25l1 4" stroke="#0e7490" stroke-width="1.4" stroke-linecap="round"/></svg></b>Shark Studio</div><div class="ib"><span class="user" id="un"></span><button class="ad" id="adb" style="display:none">Админ</button><button id="th" aria-label="Theme">☀</button><button id="lo" aria-label="Logout">⎋</button></div></header>
+<main>
+<section class="hero">
+<div class="tags"><span class="tag" style="color:var(--c1)">HTML &amp; CSS</span><span class="tag" style="color:var(--c2)">JavaScript</span><span class="tag" style="color:var(--c3)">React JS</span><span class="tag" style="color:var(--c4)">Python</span></div>
+<h1 id="hi">Салам!</h1><p class="sub">Frontend жана Python программасы</p>
+<div class="stats"><span>📅 5 ай</span><span>🗂 20 жума</span><span>📖 100 сабак</span><span>☑ 300 тапшырма</span></div>
+<div class="pr"><span id="pl"></span><span id="pp"></span></div>
+<div class="bar"><i id="pb"></i></div>
+<button class="start" id="go"><span class="pl">▶</span>Окууну баштоо<span class="ar">→</span></button>
+<p id="dnote" style="margin-top:12px;color:var(--mut);font-size:14px"></p>
+</section>
+<div class="pills" id="pills"></div>
+<div id="app"></div>
+<div class="extra"><div class="ic">✦</div><div><h2>Кошумча сабактар</h2><p>Негизги курстан тышкары: Next.js, MongoDB жана Claude менен вайбкодинг.</p></div><div class="lock" id="lk">🔒 Жабык</div></div>
+<div class="note" id="xn"></div>
+<div id="xt"></div>
+<div class="extra"><div class="ic">⌘</div><div><h2>Промпттор китепканасы</h2><p>Claude менен вайбкодингге даяр промпттор.</p></div></div>
+<div id="pr"></div>
+</main>
+
+<div class="ov on" id="auth"><div class="box">
+<div class="logo" style="margin-bottom:14px"><b><svg class="sk" viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M4 29C9 22 17 20 25 20L28 9L33 21C37 22 41 19 44 14L42 25L45 35C40 32 36 31 32 31C24 36 12 35 4 29Z"/><path fill="#fff" opacity=".85" d="M18 30L15 39L25 32Z"/><circle cx="11" cy="26" r="1.5" fill="#0e7490"/><path d="M16 25l1 4M19 25l1 4" stroke="#0e7490" stroke-width="1.4" stroke-linecap="round"/></svg></b>Shark Studio</div>
+<h2 id="at">Кирүү</h2><p class="s">Платформага кирүү же катталуу</p>
+<div class="tabs" id="mt"><button data-m="in" class="on">Кирүү</button><button data-m="up">Катталуу</button></div>
+<div id="nmw" style="display:none"><input id="nm" placeholder="Атыңыз" autocomplete="name"></div>
+<div class="tabs" id="ct" style="display:none"><button data-c="email" class="on">Email</button><button data-c="phone">Телефон</button></div>
+<input id="idf" placeholder="Email же телефон" autocomplete="username">
+<input id="pw" type="password" placeholder="Пароль (кеминде 6 белги)" autocomplete="current-password">
+<div id="pw2w" style="display:none"><input id="pw2" type="password" placeholder="Паролду кайталаңыз" autocomplete="new-password"></div>
+<div class="err" id="er"></div>
+<button class="btn w" id="sb">Кирүү</button>
+</div></div>
+
+<div class="sup" id="sup"><div class="pn"><b>Тех поддержка</b><small>Суроо болсо, жазыңыз. Shark Studio</small><a class="wa" href="https://wa.me/996990728069" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.5z"/><path d="M9 9c0 3 3 6 6 6l1.5-1.5-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg>WhatsApp</a><a class="tg" href="https://t.me/mrrobotorg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4L3 11l6 2 2 6 3-4 5 3z"/><path d="M9 13l12-9"/></svg>Telegram @mrrobotorg</a></div><button class="fab" id="supb" aria-label="Тех поддержка"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-2 2-5 2"/></svg></button></div>
+<div class="ov" id="gate"><div class="box"><h2>🔐 Админ коду</h2><p class="s">Админ катары кирүү үчүн жеке кодду киргизиңиз.</p>
+<input id="gc" placeholder="XX-0000-XX-0000" autocomplete="off" autocapitalize="characters"><div class="err" id="ge"></div>
+<button class="btn w" id="gb">Ырастоо</button><button class="btn w g" id="gl">Чыгуу</button></div></div>
+<div class="ov" id="les"><div class="box wide" id="lb"></div></div>
+<div class="ov" id="adm"><div class="box wide" id="ab"></div></div>
+
+<script type="text/plain" id="lc">
+=== 0-0
+## HTML деген эмне?
+HTML (HyperText Markup Language) — веб-беттин түзүмүн сүрөттөгөн белгилөө тили. Ал браузерге «бул — аталыш, бул — абзац, бул — шилтеме» деп айтат.
+
+## Тег жана элемент
+Тегдер бурчтуу кашаада жазылат: `<p>`. Көбүнүн ачылышы жана жабылышы бар: `<p>Салам</p>`. Ачылыш + мазмун + жабылыш = элемент.
+
+~~~html
+<!DOCTYPE html>
+<html lang="ky">
+<head><meta charset="utf-8"><title>Менин барагым</title></head>
+<body>
+  <h1>Салам, дүйнө!</h1>
+  <p>Бул менин биринчи барагым.</p>
+  <a href="#">Шилтеме</a>
+  <button>Бас мени</button>
+</body>
+</html>
+~~~
+
+Кодду өзгөртүп, «Иштетүү» баскычын басып көрүңүз.
+=== 0-1
+## Семантикалык тегдер
+Семантикалык тег өзүнүн маанисин аталышы менен көрсөтөт. Бул SEO үчүн жана экран окуучулар үчүн маанилүү.
+
+`header` — баш, `nav` — меню, `main` — негизги мазмун, `section` — бөлүм, `article` — өз алдынча макала, `footer` — төмөнкү бөлүк.
+
+~~~html
+<header><h1>Менин блогум</h1></header>
+<nav><a href="#">Башкы</a> | <a href="#">Жөнүндө</a></nav>
+<main>
+  <article>
+    <h2>Биринчи макала</h2>
+    <p>Бул <strong>маанилүү</strong> жана бул <em>басым</em>.</p>
+    <ul><li>HTML</li><li>CSS</li><li>JS</li></ul>
+  </article>
+</main>
+<footer>© 2026</footer>
+~~~
+
+## Форматтоо
+`strong` — жоон, `em` — курсив, `ul`/`ol` — тизме, `br` — жаңы сап.
+=== 0-2
+## CSS деген эмне?
+CSS (Cascading Style Sheets) — HTML элементтеринин сырткы көрүнүшүн (түс, өлчөм, орун) башкарат.
+
+## CSS кошуунун 3 жолу
+1) Inline: `style="..."` атрибуту. 2) Ички: `<style>` тегинин ичинде. 3) Тышкы: `style.css` файлы жана `<link rel="stylesheet" href="style.css">`. Иш жүзүндө тышкы файл колдонулат.
+
+~~~html
+<style>
+  h1 { color: tomato; font-size: 32px; }
+  p  { color: #444; line-height: 1.6; }
+  .card { background: #f3f3f8; padding: 16px; border-radius: 12px; }
+</style>
+<div class="card">
+  <h1>CSS иштеди!</h1>
+  <p>Түстү жана өлчөмдү өзгөртүп көрүңүз.</p>
+</div>
+~~~
+=== 0-3
+## Block, Inline, Inline-block
+Block элемент (`div`, `p`, `h1`) жаңы саптан башталат жана бүт туурасын ээлейт. Inline элемент (`span`, `a`) саптын ичинде турат, `width` жана `height` албайт. Inline-block саптын ичинде турат, бирок өлчөм алат.
+
+~~~html
+<style>
+  .b { background: #ffd6c9; margin: 4px; }
+  .i { background: #c9e7ff; }
+  .ib { display: inline-block; width: 100px; height: 40px; background: #d4f5c9; }
+</style>
+<div class="b">Block 1</div><div class="b">Block 2</div>
+<span class="i">Inline 1</span><span class="i">Inline 2</span>
+<div class="ib">Inline-block</div><div class="ib">Inline-block</div>
+~~~
+=== 0-4
+## CSS Colors
+Түс бир нече түрдө жазылат: `red`, `#ff6347`, `rgb(255, 99, 71)`, `hsl(9, 100%, 64%)`.
+
+## Box Model
+Ар бир элемент — кутуча: `content` ичи, `padding` ички боштук, `border` жиеги, `margin` тышкы боштук. `box-sizing: border-box` болсо, `width` padding жана border менен кошо эсептелет.
+
+~~~html
+<style>
+  * { box-sizing: border-box; }
+  .box { width: 220px; padding: 20px; border: 4px solid tomato; margin: 24px; background: #fff4f0; }
+</style>
+<div class="box">Padding 20, border 4, margin 24</div>
+~~~
+=== 1-0
+## CSS селекторлору
+Селектор — кайсы элементти стилдөөнү көрсөтөт.
+
+`p` — тег боюнча, `.card` — класс боюнча, `#main` — id боюнча, `div p` — ичиндеги, `div > p` — түздөн-түз бала, `a:hover` — чычкан үстүндө.
+
+~~~html
+<style>
+  p { color: #333; }
+  .warn { color: crimson; font-weight: bold; }
+  #top { text-decoration: underline; }
+  ul > li { margin: 4px 0; }
+  a:hover { color: tomato; }
+</style>
+<p id="top">Жөнөкөй абзац</p>
+<p class="warn">Эскертүү!</p>
+<ul><li>Бир</li><li>Эки</li></ul>
+<a href="#">Мени көрсөт</a>
+~~~
+=== 1-4
+## Flexbox
+Flexbox элементтерди бир сызыкта (катар же мамыча) иреттейт. Контейнерге `display: flex` беребиз.
+
+`justify-content` — негизги огу боюнча, `align-items` — каршы огу боюнча, `gap` — аралык, `flex-wrap` — кийинки сапка өтүү.
+
+~~~html
+<style>
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #eef; padding: 12px; }
+  .row div { background: tomato; color: #fff; padding: 16px; border-radius: 8px; }
+</style>
+<div class="row"><div>1</div><div>2</div><div>3</div></div>
+~~~
+=== 4-0
+## JavaScript деген эмне?
+JavaScript — веб-баракты «жандырган» программалоо тили. Өзгөрмөлөр маалыматты сактайт: `let` — өзгөрө турган, `const` — өзгөрбөгөн.
+
+~~~js
+const name = "Абуали";
+let age = 20;
+age = age + 1;
+console.log("Салам, " + name);
+console.log("Жашы:", age);
+~~~
+
+## Эреже
+Демейки `const` колдонуңуз, өзгөртүү керек болсо гана `let`. `var` эскирген.
+=== 4-1
+## Маалымат түрлөрү
+`string` — текст, `number` — сан, `boolean` — true/false, `undefined`, `null`, `object`, `array`. Түрдү `typeof` менен текшерет.
+
+~~~js
+console.log(typeof "салам");
+console.log(typeof 42);
+console.log(typeof true);
+console.log(typeof [1, 2, 3]);
+console.log("5" + 3);   // текст кошулат
+console.log("5" - 3);   // сан болуп эсептелет
+~~~
+=== 4-2
+## Арифметикалык операторлор жана if, else
+Арифметика: `+ - * / % **`. Шарт: `if (шарт) { ... } else { ... }`.
+
+~~~js
+const score = 72;
+if (score >= 90) {
+  console.log("Эң сонун!");
+} else if (score >= 60) {
+  console.log("Жакшы");
+} else {
+  console.log("Кайра аракет кыл");
+}
+console.log(17 % 5); // калдык
+~~~
+=== 5-0
+## Функциялар
+Функция — кайра колдонула турган код блогу. Ал параметр алат жана `return` менен жыйынтык кайтарат.
+
+~~~js
+function add(a, b) {
+  return a + b;
+}
+const mul = (a, b) => a * b;   // arrow function
+console.log(add(2, 3));
+console.log(mul(4, 5));
+~~~
+=== 5-2
+## Массив методдору
+`push` кошот, `map` өзгөртөт, `filter` чыпкалайт, `find` издейт.
+
+~~~js
+const nums = [1, 2, 3, 4, 5];
+console.log(nums.map(n => n * 2));
+console.log(nums.filter(n => n % 2 === 0));
+console.log(nums.find(n => n > 3));
+~~~
+=== 6-0
+## DOM деген эмне?
+DOM — браузер HTML'ден түзгөн дарак. JavaScript `document.querySelector` менен элементти алып, аны өзгөртө алат.
+
+~~~html
+<h1 id="t">Салам</h1>
+<button id="b">Өзгөрт</button>
+[[script]]
+  const t = document.querySelector("#t");
+  document.querySelector("#b").addEventListener("click", () => {
+    t.textContent = "DOM иштеди!";
+    t.style.color = "tomato";
+  });
+[[/script]]
+~~~
+=== 6-2
+## Events
+Окуя (event) — колдонуучунун аракети: `click`, `input`, `submit`, `keydown`. `addEventListener("click", функция)` менен угабыз.
+
+~~~html
+<input id="i" placeholder="Бир нерсе жаз">
+<p id="o"></p>
+<button id="n">Эсепте</button> <span id="c">0</span>
+[[script]]
+  let k = 0;
+  document.querySelector("#i").addEventListener("input", e => {
+    document.querySelector("#o").textContent = "Сен жаздың: " + e.target.value;
+  });
+  document.querySelector("#n").addEventListener("click", () => {
+    document.querySelector("#c").textContent = ++k;
+  });
+[[/script]]
+~~~
+=== 12-0
+## Python деген эмне?
+Python — окуусу жеңил, бирок күчтүү программалоо тили: сайттарды, ботторду, маалыматты талдоону жана AI'ды жазууга колдонулат. Экранга чыгаруу үчүн `print()` бар.
+
+~~~py
+print("Салам, Python!")
+print("Мен Shark Studio'до окуп жатам")
+print(2 + 3)
+~~~
+
+Тапшырма: өзүңүздүн атыңызды жана жашыңызды 2 саптан чыгарыңыз.
+=== 12-1
+## Өзгөрмөлөр жана түрлөр
+Өзгөрмө — маалыматты сактаган атайын аталыш. Түрлөр: `int` (бүтүн), `float` (бөлчөк), `str` (текст), `bool` (True/False). Түрдү `type()` көрсөтөт.
+
+~~~py
+name = "Айдар"
+age = 19
+height = 1.75
+student = True
+print(name, age, height, student)
+print(type(name), type(age), type(height), type(student))
+~~~
+=== 12-2
+## Операторлор
+`+ - * /` — жөнөкөй амалдар, `//` — бүтүн бөлүү, `%` — калдык, `**` — даража. Салыштыруу: `== != < > <= >=`, логика: `and or not`.
+
+~~~py
+print(17 / 5)
+print(17 // 5)
+print(17 % 5)
+print(2 ** 10)
+print(5 > 3 and 2 == 2)
+~~~
+=== 12-3
+## input жана f-string
+`input()` колдонуучудан текст алат, `int()` аны санга айлантат. f-string өзгөрмөнү тексттин ичине коёт. Төмөнкү талаага `Айдар;19` деп жазып иштетиңиз.
+
+~~~py
+name = input("Атыңыз: ")
+age = int(input("Жашыңыз: "))
+print(f"Салам, {name}! Кийинки жылы {age + 1} жашта болосуз.")
+~~~
+=== 12-4
+## Шарттар: if, elif, else
+Программа шартка жараша ар кандай жол тандайт. Python'до кыйыр (4 боштук) маанилүү.
+
+~~~py
+score = 78
+if score >= 90:
+    print("5")
+elif score >= 70:
+    print("4")
+elif score >= 50:
+    print("3")
+else:
+    print("2")
+~~~
+=== 13-0
+## while цикли
+Шарт чын болгондо кайталайт. Токтотуу үчүн `break`, өткөрүү үчүн `continue`.
+
+~~~py
+n = 1
+while n <= 5:
+    print("Сан:", n)
+    n += 1
+~~~
+
+Эскертүү: шарт эч качан жалган болбосо, цикл чексиз кайталанат.
+=== 13-1
+## for жана range
+`for` тизмени же `range()` боюнча айланат: `range(5)` → 0..4, `range(1, 6)` → 1..5, `range(0, 10, 2)` → кадам 2.
+
+~~~py
+for i in range(1, 6):
+    print(i, "x 7 =", i * 7)
+for ch in "Python":
+    print(ch)
+~~~
+=== 13-2
+## Тизмелер (list)
+Тизме — иреттелген, өзгөрө турган жыйнак: `[1, 2, 3]`. Индекс 0'дөн башталат, `-1` — акыркы.
+
+~~~py
+fruits = ["алма", "банан", "алмурут"]
+print(fruits[0], fruits[-1])
+fruits.append("үзүм")
+fruits[1] = "апельсин"
+print(fruits, len(fruits))
+print(fruits[1:3])
+~~~
+=== 13-3
+## Tuple жана set
+`tuple` — өзгөрбөйт `(1, 2)`; `set` — кайталанбас элементтер `{1, 2}`.
+
+~~~py
+point = (10, 20)
+x, y = point
+print(x, y)
+s = {1, 2, 2, 3, 3, 3}
+print(s)
+s.add(10)
+print(3 in s, len(s))
+~~~
+=== 13-4
+## Dictionary
+`dict` — «ачкыч: маани» жуптары.
+
+~~~py
+user = {"name": "Айдар", "age": 19}
+user["city"] = "Бишкек"
+print(user["name"], user.get("phone", "жок"))
+for k, v in user.items():
+    print(k, "=", v)
+~~~
+=== 14-0
+## Функциялар (1-бөлүк)
+Функция — кайра колдонулуучу код блогу: `def` менен жарыяланат, аты менен чакырылат.
+
+~~~py
+def greet():
+    print("Салам!")
+
+greet()
+greet()
+~~~
+=== 14-1
+## Параметрлер жана return
+Функция маалымат алат (параметр) жана жыйынтык кайтарат (`return`). Демейки маани да берүүгө болот.
+
+~~~py
+def power(base, exp=2):
+    return base ** exp
+
+print(power(5))
+print(power(2, 10))
+~~~
+=== 14-2
+## Scope жана lambda
+Функциянын ичиндеги өзгөрмө тышта көрүнбөйт (local scope). `lambda` — кыска аноним функция.
+
+~~~py
+x = 10
+def show():
+    x = 99
+    print("ичинде:", x)
+show()
+print("сыртында:", x)
+double = lambda n: n * 2
+print(double(21))
+~~~
+=== 14-3
+## Модулдар жана import
+Модул — даяр функциялар топтому: `math`, `random`, `time`. `import` менен кошулат.
+
+~~~py
+import math
+import random
+print(math.sqrt(144), math.pi)
+print(random.randint(1, 6))
+print(random.choice(["таш", "кагаз", "кайчы"]))
+~~~
+=== 14-4
+## Практика: калькулятор
+Функциялар менен жөнөкөй калькулятор түзөбүз. Талаага `12;4;/` деп жазыңыз.
+
+~~~py
+def calc(a, b, op):
+    if op == "+": return a + b
+    if op == "-": return a - b
+    if op == "*": return a * b
+    if op == "/": return a / b if b != 0 else "0'гө бөлүнбөйт"
+    return "Белгисиз оператор"
+
+a = float(input("a: "))
+b = float(input("b: "))
+op = input("оператор: ")
+print("Жыйынтык:", calc(a, b, op))
+~~~
+
+Тапшырма: `**` жана `%` операторлорун кошуңуз.
+=== 15-0
+## Стринг методдору
+Текст менен иштөөчү даяр методдор.
+
+~~~py
+s = "  Shark Studio  "
+print(s.strip().upper())
+print(s.lower().replace("shark", "SHARK"))
+print("a,b,c".split(","))
+print("-".join(["Py", "thon"]))
+print("Python"[::-1])
+~~~
+=== 15-1
+## Тизме методдору жана comprehension
+`sort`, `reverse`, `pop`, `remove`, `sum`, `min`, `max`. List comprehension тизмени бир сапта түзөт.
+
+~~~py
+nums = [5, 3, 8, 1]
+nums.sort()
+print(nums, sum(nums), max(nums))
+squares = [n * n for n in range(1, 8)]
+even = [n for n in squares if n % 2 == 0]
+print(squares)
+print(even)
+~~~
+=== 15-2
+## Файлдар менен иштөө
+Файлды `open()` менен ачабыз. `with` блогу аны өзү жабат. (Браузерде иштебейт — компьютериңизде сынап көрүңүз.)
+
+~~~txt
+with open("notes.txt", "w", encoding="utf-8") as f:
+    f.write("Биринчи сап\n")
+    f.write("Экинчи сап\n")
+
+with open("notes.txt", "r", encoding="utf-8") as f:
+    for line in f:
+        print(line.strip())
+~~~
+=== 15-3
+## Каталар: try / except
+Ката программаны токтотпошу үчүн `try/except` колдонулат. Талаага `abc` деп жазып, андан кийин `5` менен сынаңыз.
+
+~~~py
+try:
+    n = int(input("Сан жазыңыз: "))
+    print(100 / n)
+except ValueError:
+    print("Бул сан эмес!")
+except ZeroDivisionError:
+    print("0'гө бөлүүгө болбойт")
+finally:
+    print("Бүттү")
+~~~
+=== 15-4
+## Экзамен: 1-ай
+Төмөнкү тапшырмаларды өз алдынча аткарыңыз: 1) 1'ден 20'га чейинки жуп сандардын суммасы. 2) Тизмедеги эң узун сөздү табуу. 3) Сөз палиндромбу текшерүү. Мисал:
+
+~~~py
+def is_palindrome(w):
+    w = w.lower()
+    return w == w[::-1]
+
+words = ["level", "python", "радар"]
+print([w for w in words if is_palindrome(w)])
+print(sum(n for n in range(1, 21) if n % 2 == 0))
+print(max(["a", "python", "code"], key=len))
+~~~
+=== 16-0
+## Класстар жана объекттер
+Класс — объект үчүн чийме, объект — анын нускасы. Объектинин касиеттери жана методдору болот.
+
+~~~py
+class Dog:
+    sound = "Гав!"
+
+a = Dog()
+b = Dog()
+print(a.sound, b.sound)
+~~~
+=== 16-1
+## __init__ жана self
+`__init__` объект түзүлгөндө иштейт, `self` — объектинин өзү.
+
+~~~py
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    def intro(self):
+        print("Мен", self.name, "—", self.age, "жашмын")
+
+s = Student("Айдар", 19)
+s.intro()
+~~~
+=== 16-2
+## Мурасталыш
+Класс башка класстын касиеттерин ала алат: `class Cat(Animal)`. `super()` ата классты чакырат.
+
+~~~py
+class Animal:
+    def __init__(self, name):
+        self.name = name
+    def speak(self):
+        print(self.name, "үн чыгарды")
+
+class Cat(Animal):
+    def speak(self):
+        print(self.name, "мяу дейт")
+
+Animal("Жаныбар").speak()
+Cat("Мурка").speak()
+~~~
+=== 16-3
+## Инкапсуляция жана магиялык методдор
+`_ат` — ичтен колдонуу үчүн белги. `__str__` объект print болгондо кандай көрүнөрүн аныктайт.
+
+~~~py
+class Account:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self._balance = balance
+    def __str__(self):
+        return self.owner + ": " + str(self._balance) + " сом"
+
+print(Account("Айдар", 500))
+~~~
+=== 16-4
+## Практика: банк аккаунту
+Депозит жана алуу методдору бар класс жазабыз. Алуу учурунда каражат жетпесе, ката көрсөтөт.
+
+~~~py
+class Bank:
+    def __init__(self, balance=0):
+        self.balance = balance
+    def deposit(self, n):
+        self.balance += n
+    def withdraw(self, n):
+        if n > self.balance:
+            print("Каражат жетишсиз!")
+        else:
+            self.balance -= n
+
+acc = Bank(1000)
+acc.deposit(500)
+acc.withdraw(2000)
+acc.withdraw(300)
+print(acc.balance)
+~~~
+
+Тапшырма: транзакциялар тарыхын тизмеде сактаңыз.
+=== 17-0
+## datetime
+Күн жана убакыт менен иштөө. (Толук модуль компьютериңизде иштейт.)
+
+~~~txt
+from datetime import datetime, timedelta
+
+now = datetime.now()
+print(now.strftime("%d.%m.%Y %H:%M"))
+print(now + timedelta(days=7))
+~~~
+=== 17-1
+## random жана math
+Кокус сандар, тандоо, аралаштыруу жана математика.
+
+~~~py
+import random, math
+nums = [1, 2, 3, 4, 5]
+random.shuffle(nums)
+print(nums)
+print(random.randint(1, 100))
+print(math.floor(7.8), math.ceil(7.2), math.factorial(5))
+~~~
+=== 17-2
+## JSON
+JSON — маалымат алмашуу форматы. `dumps` — объектти тексике, `loads` — текстти объектке айлантат.
+
+~~~py
+import json
+data = {"name": "Айдар", "skills": ["HTML", "Python"]}
+text = json.dumps(data)
+print(text)
+back = json.loads(text)
+print(back["skills"][1])
+~~~
+=== 17-3
+## collections
+`Counter` элементтерди санайт, `defaultdict` жок ачкычка демейки маани берет. (Компьютериңизде иштетиңиз.)
+
+~~~txt
+from collections import Counter, defaultdict
+
+print(Counter("abracadabra").most_common(2))
+groups = defaultdict(list)
+for w in ["ай", "аба", "бал", "бак"]:
+    groups[w[0]].append(w)
+print(dict(groups))
+~~~
+=== 17-4
+## Практика: консолдук To-Do
+Тапшырмалар тизмесин башкарабыз.
+
+~~~py
+todo = []
+def add(t):
+    todo.append({"text": t, "done": False})
+def done(i):
+    todo[i]["done"] = True
+def show():
+    for i, t in enumerate(todo):
+        print(i, "[x]" if t["done"] else "[ ]", t["text"])
+
+add("Python үйрөнүү")
+add("Долбоор жасоо")
+done(0)
+show()
+~~~
+=== 18-0
+## pip жана виртуалдык чөйрө
+`pip` — китепкана орноткуч, `venv` — долбоор үчүн өзүнчө чөйрө. Терминалда:
+
+~~~sh
+python -m venv venv
+source venv/bin/activate      # Windows: venv\Scripts\activate
+pip install requests
+pip freeze > requirements.txt
+~~~
+=== 18-1
+## requests жана API
+`requests` интернеттен маалымат алат. JSON жоопту `.json()` менен окуйбуз. (Компьютериңизде иштетиңиз.)
+
+~~~txt
+import requests
+
+r = requests.get("https://api.github.com/users/octocat")
+print(r.status_code)
+data = r.json()
+print(data["name"], data["public_repos"])
+~~~
+=== 18-2
+## Регулярдык туюнтмалар (re)
+Тексттен үлгү боюнча издөө. `\d` — цифра, `\w` — тамга/цифра, `+` — бир же көп.
+
+~~~txt
+import re
+
+text = "Байланыш: +996 990 728 069, 0700 123 456"
+print(re.findall(r"\d+", text))
+print(re.search(r"\+996 \d{3} \d{3} \d{3}", text).group())
+~~~
+=== 18-3
+## Генераторлор
+`yield` маанилерди бирден берет, эс тутумду үнөмдөйт.
+
+~~~py
+def countdown(n):
+    while n > 0:
+        yield n
+        n -= 1
+
+for x in countdown(5):
+    print(x)
+~~~
+=== 18-4
+## Декораторлор
+Декоратор функцияны өзгөртпөй, ага жаңы мүмкүнчүлүк кошот. (Компьютериңизде иштетиңиз.)
+
+~~~txt
+import time
+
+def timer(fn):
+    def wrap(*a, **k):
+        t = time.time()
+        r = fn(*a, **k)
+        print("Убакыт:", round(time.time() - t, 4))
+        return r
+    return wrap
+
+@timer
+def work():
+    return sum(range(1_000_000))
+
+print(work())
+~~~
+=== 19-0
+## Долбоор: «Сан табуу» оюну
+Компьютер 1..20 арасында сан ойлойт, сиз табасыз. Мисал үчүн окуу жоопторун талаага жазыңыз: `10;15;12;13`.
+
+~~~py
+import random
+secret = random.randint(1, 20)
+for attempt in range(1, 6):
+    g = int(input("Божомол: "))
+    if g == secret:
+        print("Туура! Аракет:", attempt)
+        break
+    print("Көбүрөөк" if g < secret else "Азыраак")
+else:
+    print("Жеңилдиңиз. Сан:", secret)
+~~~
+=== 19-1
+## Долбоор: Telegram бот
+Боттун негизи: `python-telegram-bot` китепканасы. Токенди @BotFather'ден алабыз. Эч качан токенди ачык жерге жарыялабаңыз. (Компьютериңизде иштетиңиз.)
+
+~~~txt
+from telegram.ext import Application, CommandHandler
+
+async def start(update, context):
+    await update.message.reply_text("Салам! Мен Shark Studio ботумун")
+
+app = Application.builder().token("СИЗДИН_ТОКЕН").build()
+app.add_handler(CommandHandler("start", start))
+app.run_polling()
+~~~
+=== 19-2
+## Долбоор: CSV маалыматын талдоо
+Студенттердин баллдарынан орточо мааниси жана эң мыктысы.
+
+~~~py
+csv = """name,score
+Айдар,85
+Айгерим,92
+Бектур,70
+Нурай,88"""
+rows = [r.split(",") for r in csv.split("\n")[1:]]
+scores = [int(r[1]) for r in rows]
+print("Орточо:", sum(scores) / len(scores))
+best = max(rows, key=lambda r: int(r[1]))
+print("Мыкты:", best[0], best[1])
+~~~
+=== 19-3
+## Кайталоо
+Эки айдын темаларын кайталайбыз: түрлөр, шарттар, циклдер, тизме/dict, функциялар, класстар, JSON. Төмөнкү кодду өзүңүз өзгөртүп көрүңүз.
+
+~~~py
+students = {"Айдар": [5, 4, 5], "Нурай": [4, 4, 3]}
+for name, marks in students.items():
+    avg = sum(marks) / len(marks)
+    print(name, round(avg, 2), "✔" if avg >= 4 else "✘")
+~~~
+=== 19-4
+## Акыркы экзамен
+Жыйынтык тапшырма: «Студенттер каталогу» программасын жазыңыз — класс `Student`, студенттерди тизмеге кошуу, орточо балл, эң мыкты студентти табуу, жыйынтыкты JSON'го чыгаруу. Башталышы:
+
+~~~py
+import json
+
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+    def avg(self):
+        return sum(self.marks) / len(self.marks)
+
+group = [Student("Айдар", [5, 5, 4]), Student("Нурай", [4, 3, 4])]
+best = max(group, key=lambda s: s.avg())
+print("Мыкты:", best.name)
+print(json.dumps({s.name: round(s.avg(), 2) for s in group}))
+~~~
+</script>
+<script>
+var M=[["1-ай","HTML &amp; CSS","HTML, CSS","--c1"],["2-ай","JavaScript","JavaScript","--c2"],["3-ай","React JS","React JS","--c3"],["1-ай","Python","Python негиздери","--c4","01"],["2-ай","Python","Python тереңдетүү","--c4","02"]];
+var W=[
+[0,"HTML жана CSS негиздери","HTML деген эмне|15|1;Семантикалык тегдер жана форматтоо|12|1;CSS деген эмне. CSS кошуу жолдору|14|1;Block, Inline, Inline-block|11;CSS Colors жана Box Model|14"],
+[0,"HTML жана CSS элементтери","CSS селекторлору (1-бөлүк)|12;CSS селекторлору (2-бөлүк)|10;HTML Input жана Form|11;HTML таблицалар|10;Flexbox менен иштөө|11"],
+[0,"CSS Layout жана адаптивдүү дизайн","Flexbox жана CSS Grid|10;CSS Position|11;Адаптивдүү верстка (Media Queries)|11;CSS анимация, псевдоэлементтер жана бирдиктер|10;Экзамен жана тест|0|0|e"],
+[0,"Практикалык долбоор","Figma менен иштөө|14;Долбоорду версткалоо, 2-бөлүк|0|0|p;Долбоорду версткалоо, 3-бөлүк|0|0|p;Долбоорду аяктоо, адаптивдүү верстка, 4-бөлүк|0|0|p;Git жана GitHub|13"],
+[1,"JavaScript негиздери","JavaScript менен таанышуу. let, const|14;Маалымат түрлөрү|15;Арифметикалык операторлор жана if, else|12;Логикалык жана салыштыруу операторлору|11;Массивдер жана объекттер|12"],
+[1,"Функциялар жана массивдер","Функциялар (1-бөлүк)|12;Функциялар (2-бөлүк)|12;Массив методдору (1-бөлүк)|11;Массив методдору (2-бөлүк)|14;Циклдер for жана while|13"],
+[1,"DOM жана браузер менен иштөө","DOM деген эмне. querySelector|12;HTML жана CSS элементтерин JS менен өзгөртүү|11;Events, addEventListener|12;createElement, append, remove|11;LocalStorage, JSON. To-Do List|14"],
+[1,"API жана заманбап JavaScript","API деген эмне. Fetch API|13;Promise, Async-Await, try-catch|13;API менен практика. Фильмдер жана товарлар|11;Spread, Destructuring, Set жана Map|14;Кайталоо. Жыйынтык долбоор жана экзамен|0|0|e"],
+[2,"React JS негиздери","React JS менен таанышуу|13;JSX жана компоненттер|12;Функционалдык компоненттер|10;Props менен иштөө|11;Практика. Props жана Components|11"],
+[2,"State жана React Hooks","useState Hook. State деген эмне|12;useState менен Input жана Form|10;Шарттуу рендеринг|11;Массивдер менен иштөө. map, filter, find|10;Events жана State. Практика|10"],
+[2,"API жана React Router","React Router DOM|14;useEffect жана API|10;Axios, Loading жана Error|9;useParams жана useNavigate|8;Долбоор: API аркылуу фильмдерди издөө|0|0|p"],
+[2,"Практикалык долбоор","Долбоорду баштоо. Figma дизайнын талдоо|0|0|p;Интерфейсти түзүү. Components, Props, State|0|0|p;API, Axios аркылуу маалымат алуу|0|0|p;Издөө, фильтрлөө, Routing|0|0|p;Долбоорду интернетке чыгаруу (Vercel)|10|0|e"],
+[3,"Python менен таанышуу","Python деген эмне. print|12;Өзгөрмөлөр жана маалымат түрлөрү|12;Операторлор|11;input жана f-string|11;Шарттар: if, elif, else|12"],
+[3,"Циклдер жана жыйнактар","while цикли|10;for жана range|11;Тизмелер (list)|12;Tuple жана set|10;Dictionary|12"],
+[3,"Функциялар жана модулдар","Функциялар (1-бөлүк)|11;Параметрлер жана return|11;Scope жана lambda|10;Модулдар жана import|10;Практика: калькулятор|0|0|p"],
+[3,"Практика жана экзамен","Стринг методдору|11;Тизме методдору жана comprehension|12;Файлдар менен иштөө|10;Каталар: try / except|11;1-ай экзамени|0|0|e"],
+[4,"Объектке багытталган программалоо","Класстар жана объекттер|11;__init__ жана self|11;Мурасталыш|10;Инкапсуляция жана магиялык методдор|10;Практика: банк аккаунту|0|0|p"],
+[4,"Стандарттык китепкана","datetime|9;random жана math|10;JSON|10;collections|9;Практика: консолдук To-Do|0|0|p"],
+[4,"Маалымат жана API","pip жана виртуалдык чөйрө|9;requests жана API|10;Регулярдык туюнтмалар (re)|10;Генераторлор|9;Декораторлор|9"],
+[4,"Жыйынтык долбоорлор","Долбоор: «Сан табуу» оюну|0|0|p;Долбоор: Telegram бот|0|0|p;Долбоор: CSV маалыматын талдоо|0|0|p;Кайталоо|8;Акыркы экзамен|0|0|e"]];
+var X=[["Next.js","#e6e6ea","Next.js менен таанышуу|9;Маршруттар жана беттер|9;Server жана Client компоненттер|9;API, SEO жана деплой|9"],["MongoDB","#00e05a","MongoDB менен таанышуу|10;MongoDB’ни Next.js’те колдонуу|10;MongoDB’ни React’та колдонуу|9"],["Claude","#e8805f","Вайбкодинг жана промпттор|10;Claude тиркемеси жана жөндөөлөр|10;Дүкөн: каталог жана товарлар|10;Дүкөн: себет, заказ, деплой|10"]];
+
+var EXTRA_PR={"Вайбкодинг жана промпттор":"Сен тажрыйбалуу frontend-устатсың. Мага [долбоордун аты] жасап бер. Алгач 5 кадамдан турган план түз, анан ар бир кадамдын кодун жаз жана эмне кылганыңды жөнөкөй тилде түшүндүр.","Claude тиркемеси жана жөндөөлөр":"Мен Claude колдонууну жаңы баштадым. Өзүмдүн проектим үчүн Project instructions жазып бер: стек — React, Tailwind; жооптор кыска, код түшүндүрмөсү менен.","Дүкөн: каталог жана товарлар":"React жана Tailwind менен онлайн-дүкөндүн каталогун жаса: товар карточкалары (сүрөт, аты, баасы), издөө жана категория боюнча фильтр. Маалыматты products.js файлынан ал.","Дүкөн: себет, заказ, деплой":"Дүкөнгө себет кош: товар кошуу/өчүрүү, санын өзгөртүү, жалпы сумма. Заказ формасын жаса жана localStorage'ге сакта. Акырында Vercel'ге деплой кылуу кадамдарын жаз."};
+var BASE=[["Вайбкодинг үчүн башкы промпт","Сен тажрыйбалуу frontend-устатсың. Мага [долбоордун аты] жасап бер. Алгач 5 кадамдан турган план түз, анан ар бир кадамдын кодун жаз жана эмне кылганыңды жөнөкөй тилде түшүндүр."],["Катаны табуу","Төмөнкү кодто ката бар: [код]. Консолдогу ката: [ката]. Катанын себебин жөнөкөй тилде түшүндүр, анан оңдолгон кодду бер."],["Код ревью","Бул кодду карап чык: [код]. Окулушу, ысымдар, кайталануулар жана коопсуздук боюнча 5 кеңеш бер. Баштоочуга түшүнүктүү жаз."],["Адаптивдүү верстка","Бул HTML'ди мобилдик-биринчи принциби менен адаптивдүү кыл: [код]. Media Queries, Flexbox же Grid колдон жана өзгөрүүлөрдү түшүндүр."],["MongoDB схемасы","[долбоор] үчүн MongoDB коллекцияларын долбоорло: талаалар, типтер, индекстер жана 3 мисал документ. Next.js API маршруттарынын тизмесин да бер."],["Vercel'ге чыгаруу","Менин React/Next.js долбоорумду GitHub аркылуу Vercel'ге чыгаруу үчүн кадам-кадам нускама жаз, чөйрө өзгөрмөлөрүн (env) кошо."]];
+var P={lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',unlock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/>',book:'<path d="M3 5.5C5 4.5 8.500 4.500 12 6.500 15.500 4.500 19 4.500 21 5.500V19c-2-1-5.500-1-9 1-3.500-2-7-2-9-1z"/><path d="M12 6.500V20"/>',video:'<circle cx="12" cy="12" r="9"/><path d="M10 8.500l5 3.500-5 3.500z"/>',tasks:'<path d="M9 6h12M9 12h12M9 18h12"/><path d="M3 6l1.500 1.500L7 5M3 12l1.500 1.500L7 11M3 18l1.500 1.500L7 17"/>',trophy:'<path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9 18h6"/>',tool:'<path d="M14.500 6.500a4 4 0 0 0-5 5L3 18l3 3 6.500-6.500a4 4 0 0 0 5-5l-2.500 2.500-2.500-.5-.5-2.500z"/>',crown:'<path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/>',check:'<path d="M5 12.500l4.500 4.500L19 7"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',play:'<path d="M7 4.500v15l13-7.500z"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',chev:'<path d="M9 5l7 7-7 7"/>',spark:'<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 3v4M17 5h4"/>',term:'<rect x="3" y="4" width="18" height="16" rx="2.500"/><path d="M7 9l3 3-3 3M13 15h4"/>',shield:'<path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M5 19l1.500-1.500M17.500 6.500L19 5"/>',out:'<path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M16 8l4 4-4 4M20 12H9"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2.500"/><path d="M3 10h18M8 3v4M16 3v4"/>',layers:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5M3 17.500l9 5 9-5" opacity=".6"/>',list:'<rect x="4" y="3" width="16" height="18" rx="2.500"/><path d="M8 9l1.500 1.500L12 8M8 15l1.500 1.500L12 14M14.500 9.500H17M14.500 15.500H17"/>'};
+var EM={"🔒":"lock","🔓":"unlock","📖":"book","▷":"video","☰":"tasks","🏆":"trophy","🛠":"tool","👑":"crown","✓":"check","✕":"x","▶":"play","→":"arrow","›":"chev","✦":"spark","⌘":"term","🔐":"shield","☀":"sun","⎋":"out","📅":"cal","🗂":"layers","☑":"list"};
+var KS=Object.keys(EM).join("|"),ER=new RegExp("(<(option|textarea)\\b[\\s\\S]*?<\\/\\2>)|"+KS,"g"),ET=new RegExp(KS);
+function I(n){return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+P[n]+'</svg>'}
+function ico(h){return String(h).replace(ER,function(m,w){return w?m:I(EM[m])})}
+(function(){var d=Object.getOwnPropertyDescriptor(Element.prototype,"innerHTML");Object.defineProperty(Element.prototype,"innerHTML",{get:d.get,set:function(v){d.set.call(this,ico(v))},configurable:true});
+ var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode.nodeName;return /^(SCRIPT|TEXTAREA|STYLE|OPTION)$/.test(p)||!ET.test(n.nodeValue)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}}),a=[],n;
+ while(n=w.nextNode())a.push(n);
+ a.forEach(function(n){var sp=document.createElement("span");sp.style.display="contents";sp.innerHTML=n.nodeValue.replace(/&/g,"&amp;").replace(/</g,"&lt;");n.parentNode.replaceChild(sp,n)})})();
+document.getElementById("supb").onclick=function(){document.getElementById("sup").classList.toggle("on")};
+var skP=null;
+function ldS(u){return new Promise(function(res,rej){var x=document.createElement("script");x.src=u;x.onload=res;x.onerror=function(){rej()};document.head.appendChild(x)})}
+function loadSk(){if(skP)return skP;var B=["https://cdnjs.cloudflare.com/ajax/libs/skulpt/1.2.0/","https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/"];
+ skP=(async function(){for(var i=0;i<B.length;i++){try{await ldS(B[i]+"skulpt.min.js");await ldS(B[i]+"skulpt-stdlib.js");if(window.Sk)return}catch(e){}}throw new Error("Python кыймылдаткычы жүктөлгөн жок. Интернетти текшериңиз.")})();return skP}
+async function runPy(code,out,inp){out.style.display="block";out.textContent="Жүктөлүүдө…";
+ try{await loadSk()}catch(e){out.textContent=e.message;skP=null;return}
+ var ln=(inp||"").split(";"),k=0;out.textContent="";
+ Sk.configure({output:function(t){out.textContent+=t},read:function(x){if(Sk.builtinFiles===undefined||Sk.builtinFiles["files"][x]===undefined)throw "File not found: "+x;return Sk.builtinFiles["files"][x]},inputfun:function(p){var v=k<ln.length?ln[k++].trim():"";out.textContent+=p+v+"\n";return v},__future__:Sk.python3});
+ try{await Sk.misceval.asyncToPromise(function(){return Sk.importMainWithBody("<stdin>",false,code,true)})}catch(e){out.textContent+="\nКата: "+e.toString()}}
+function dayNo(){var a=new Date(me&&me.created||Date.now()),b=new Date();a.setHours(0,0,0,0);b.setHours(0,0,0,0);return Math.round((b-a)/864e5)}
+function allOpen(){return !!me&&(isAdm()||!!me.openAll||gl.daily===false)}
+function lnum(w,i){return w<12?w*5+i:(w-12)*5+i}
+function isOpenL(w,i,id){return allOpen()||!!(me.done&&me.done[id])||lnum(w,i)<=dayNo()}
+function toast(t){var e=document.getElementById("toast");if(!e){e=document.createElement("div");e.id="toast";document.body.appendChild(e)}e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove("on")},2600)}
+var lastDay=-1;setInterval(function(){if(me&&dayNo()!==lastDay){lastDay=dayNo();render()}},60000);
+var admOK=false,gtry=0,AS="fullcode-admin-v1",AH="2cc18cf3384c329e644ec21c06e18a15b2aa468b073bcc455973919ae1da51ab",LQ=[],LB=false,fails=0,lockT=0,dbL={},db=null,me=null,mode="in",ch="email",users=[],gl={unlockAll:false},extraPr=[],unsub=[];
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function sget(){try{return localStorage.getItem("fc_uid")}catch(e){return window._u||null}}
+function sset(v){try{v?localStorage.setItem("fc_uid",v):localStorage.removeItem("fc_uid")}catch(e){window._u=v}}
+var enc=function(s){return new TextEncoder().encode(s)};
+var hex=function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")};
+async function hpw(pw,salt){var k=await crypto.subtle.importKey("raw",enc(pw),"PBKDF2",false,["deriveBits"]);return hex(await crypto.subtle.deriveBits({name:"PBKDF2",salt:enc(salt),iterations:100000,hash:"SHA-256"},k,256))}
+async function uidOf(s){return hex(await crypto.subtle.digest("SHA-256",enc(s))).slice(0,24)}
+function norm(c,v){v=v.trim();return c==="email"?v.toLowerCase():v.replace(/[^\d]/g,"")}
+var LC={};(function(){var p=$("lc").textContent.replace(/\[\[\/script\]\]/g,"<\/script>").replace(/\[\[script\]\]/g,"<script>").split(/^=== (\S+)\n/m);for(var i=1;i<p.length;i+=2)LC[p[i]]=p[i+1].trim()})();
+function getLC(id){return dbL[id]||LC[id]||""}
+function renderC(t){return t.split("~~~").map(function(s,i){
+ if(i%2==0)return s.trim()?s.trim().split(/\n\s*\n/).map(function(p){p=p.trim();if(p.indexOf("## ")==0)return "<h4>"+esc(p.slice(3))+"</h4>";return "<p>"+esc(p).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\n/g,"<br>")+"</p>"}).join(""):"";
+ var m=s.match(/^(\w+)\n/),l=m?m[1]:"html",c=m?s.slice(m[0].length):s;
+ var tx=esc(c.replace(/\n$/,""));if(l=="txt"||l=="sh")return '<div class="cb"><textarea class="cd" readonly spellcheck="false" data-l="'+l+'">'+tx+'</textarea></div>';
+ if(l=="py")return '<div class="cb"><textarea class="cd" spellcheck="false" data-l="py">'+tx+'</textarea><input class="stdin" placeholder="input() үчүн жооптор (; менен бөлүңүз)"><button class="btn s" data-run="1">▶ Иштетүү</button><pre class="po"></pre></div>';
+ return '<div class="cb"><textarea class="cd" spellcheck="false" data-l="'+l+'">'+tx+'</textarea><button class="btn s" data-run="1">▶ Иштетүү</button><iframe class="pv" sandbox="allow-scripts"></iframe></div>'}).join("")}
+function log(a,d,u){var m=u||me;if(!m)return;LQ.push({uid:m.id,name:m.name,a:a,d:String(d||"").slice(0,120),t:Date.now()});flush()}
+async function flush(){if(LB||!db)return;LB=true;try{while(LQ.length){var x=LQ.shift();await db.collection("logs").doc("l"+x.t+Math.random().toString(36).slice(2,6)).set(x)}}catch(e){}LB=false}
+function fail(er,m,who){er.textContent=m;fails++;log("login_fail",who,{id:"-",name:"guest"});if(fails>=5){lockT=Date.now()+60000;fails=0}}
+function gate(){$("auth").classList.remove("on");$("gate").classList.add("on");$("gc").value="";$("ge").textContent="";setTimeout(function(){$("gc").focus()},50)}
+$("gb").onclick=async function(){var c=$("gc").value.trim().toUpperCase();if(await hpw(c,AS)===AH){admOK=true;gtry=0;log("admin_code_ok","");start()}else{gtry++;log("admin_code_fail",gtry+"/3");$("ge").textContent="Туура эмес код ("+gtry+"/3)";if(gtry>=3){gtry=0;$("gl").click()}}};
+$("gc").onkeydown=function(e){if(e.key==="Enter")$("gb").click()};
+$("gl").onclick=function(){$("gate").classList.remove("on");$("lo").click()};
+function isAdm(){return me&&me.role==="admin"}
+function extOpen(){return isAdm()||me.unlocked||gl.unlockAll}
+function allPr(){return BASE.concat(extraPr)}
+
+/* ---- auth ---- */
+function setMode(m){mode=m;var up=m==="up";$("at").textContent=up?"Катталуу":"Кирүү";$("sb").textContent=up?"Аккаунт түзүү":"Кирүү";
+ $("nmw").style.display=up?"block":"none";$("ct").style.display=up?"flex":"none";$("pw2w").style.display=up?"block":"none";$("er").textContent="";
+ Array.from($("mt").children).forEach(function(b){b.classList.toggle("on",b.dataset.m===m)});
+ $("idf").placeholder=up?(ch==="email"?"Email":"Телефон (мис. +996700123456)"):"Email же телефон";
+ $("pw").autocomplete=up?"new-password":"current-password"}
+$("mt").onclick=function(e){if(e.target.dataset.m)setMode(e.target.dataset.m)};
+$("ct").onclick=function(e){if(e.target.dataset.c){ch=e.target.dataset.c;Array.from($("ct").children).forEach(function(b){b.classList.toggle("on",b.dataset.c===ch)});$("idf").type=ch==="email"?"email":"tel";setMode("up")}};
+$("sb").onclick=async function(){
+ var er=$("er");er.textContent="";if(!db){er.textContent="База данных жеткиликсиз. Баракты кайра ачыңыз.";return}
+ var raw=$("idf").value,pw=$("pw").value,c=ch;
+ if(mode==="in")c=raw.indexOf("@")>-1?"email":"phone";
+ var id=norm(c,raw);
+ if(c==="email"&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(id)){er.textContent="Email туура эмес";return}
+ if(c==="phone"&&id.length<9){er.textContent="Телефон номери туура эмес";return}
+ if(pw.length<6){er.textContent="Пароль кеминде 6 белги болсун";return}
+ if(Date.now()<lockT){er.textContent="Өтө көп ката. 1 мүнөттөн кийин кайра аракет кылыңыз";return}$("sb").disabled=true;
+ try{var uid=await uidOf(c+":"+id),ref=db.doc("users/"+uid),s=await ref.get();
+  if(mode==="up"){
+   var nm=$("nm").value.trim();if(!nm){er.textContent="Атыңызды жазыңыз";return}
+   if(pw!==$("pw2").value){er.textContent="Паролдор дал келбейт";return}
+   if(s.exists){er.textContent="Мындай аккаунт бар. Кирүүнү басыңыз";return}
+   var all=await db.collection("users").get(),salt=hex(crypto.getRandomValues(new Uint8Array(12)));
+   var d={name:nm,method:c,contact:id,salt:salt,hash:await hpw(pw,salt),role:all.docs.length?"user":"admin",unlocked:false,done:{},created:Date.now()};
+   await ref.set(d);me=Object.assign({id:uid},d)
+  }else{
+   if(!s.exists){fail(er,"Аккаунт табылган жок",c+":"+id);return}
+   var u=s.data();if(await hpw(pw,u.salt)!==u.hash){fail(er,"Пароль туура эмес",c+":"+id);return}
+   me=Object.assign({id:uid},u)}
+  sset(uid);log(mode==="up"?"register":"login",c);fails=0;start()
+ }catch(e){er.textContent="Ката: "+(e&&e.message||e)}finally{$("sb").disabled=false}};
+$("lo").onclick=function(){if(me)log("logout","");sset(null);me=null;admOK=false;asub=false;$("gate").classList.remove("on");$("les").classList.remove("on");unsub.forEach(function(f){try{f()}catch(e){}});unsub=[];$("adm").classList.remove("on");$("les").classList.remove("on");$("pw").value="";$("auth").classList.add("on")};
+
+/* ---- main ---- */
+function start(){$("pw").value="";if(isAdm()&&!admOK){gate();return}$("auth").classList.remove("on");$("gate").classList.remove("on");log("page_open","");
+ $("un").textContent=me.name;$("adb").style.display=isAdm()&&admOK?"inline-block":"none";
+ unsub.push(db.doc("settings/global").onSnapshot(function(s){gl=s.exists?s.data():{unlockAll:false};render()}));
+ unsub.push(db.collection("lessons").onSnapshot(function(q){dbL={};q.docs.forEach(function(d){dbL[d.id]=d.data().text})}));
+ unsub.push(db.collection("prompts").onSnapshot(function(q){extraPr=q.docs.map(function(d){return [d.data().title,d.data().text,d.id]});render()}));
+ unsub.push(db.doc("users/"+me.id).onSnapshot(function(s){if(!s.exists){$("lo").click();return}me=Object.assign({id:me.id},s.data());$("adb").style.display=isAdm()&&admOK?"inline-block":"none";render()}));
+ render()}
+function lessonList(){var a=[];W.forEach(function(w,wi){w[2].split(";").forEach(function(l,i){a.push({id:wi+"-"+i,w:wi,i:i,p:l.split("|"),m:w[0]})})});return a}
+var LS=lessonList();
+function render(){if(!me)return;
+ $("hi").textContent="Салам, "+me.name+"!";
+ var h="",cur=-1,wn=0;
+ W.forEach(function(w,wi){
+  if(w[0]!==cur){cur=w[0];var m=M[cur];h+='<div class="mh" id="m'+cur+'"><div class="n">'+(m[4]||('0'+(cur+1)))+'</div><div><small style="color:var('+m[3]+')">'+m[0]+' · '+m[1]+'</small><h2>'+m[2]+'</h2></div></div>'}
+  wn++;h+='<div class="wk"><small>'+wn+'-жума</small><h3>'+w[1]+'</h3>';
+  w[2].split(";").forEach(function(l,i){var p=l.split("|"),id=wi+"-"+i,mt='';
+   if(p[1]>0)mt+='<span>📖 '+p[1]+'</span>';if(p[2]==1)mt+='<span>▷ 1</span>';
+   if(p[3]=="e")mt+='<span class="badge ex">🏆 Экзамен</span>';if(p[3]=="p")mt+='<span class="badge pj">🛠 Долбоор</span>';mt+='<span>☰ 3</span>';
+   var o0=isOpenL(wi,i,id),dl=lnum(wi,i)-dayNo();if(!o0)mt='<span>🔒 '+(dl===1?"Эртең ачылат":dl+" күндөн кийин ачылат")+'</span>';
+   h+='<button class="ls'+(me.done&&me.done[id]?' done':'')+(o0?'':' lkd')+'" data-id="'+id+'"><span class="num" style="background:'+(o0?'var('+M[cur][3]+')':'var(--chip);color:var(--mut)')+'">'+(o0?(i+1):'🔒')+'</span><span><div class="t">'+p[0]+'</div><div class="meta">'+mt+'</div></span><span class="chev">›</span></button>'});
+  h+='</div>'});
+ $("app").innerHTML=h;
+ var pl="";M.forEach(function(m,i){pl+='<a class="pill" href="#m'+i+'"><i class="dot" style="background:var('+m[3]+')"></i><span>'+m[0]+'</span> '+m[2]+'</a>'});$("pills").innerHTML=pl;
+ var n=Object.keys(me.done||{}).length,pc=Math.round(n/LS.length*100);
+ $("pl").textContent=LS.filter(function(l){return isOpenL(l.w,l.i,l.id)}).length+" / "+LS.length+" күн ачылды";$("dnote").textContent=allOpen()?"Бардык сабактар ачык.":"Күнүнө 1 жаңы сабак ачылат. Бүгүн "+(dayNo()+1)+"-күн.";$("pp").textContent=pc+"%";$("pb").style.width=pc+"%";
+ var op=extOpen();$("lk").innerHTML=op?"🔓 Ачык":"🔒 Жабык";
+ $("xn").innerHTML=op?"🔓 Кошумча сабактар ачык. Сабакты басыңыз.":"🔒 Бул сабактарды ачуу үчүн администраторго кайрыл.";
+ var xh="";X.forEach(function(x,xi){xh+='<div class="wk"><h3 class="d"><i class="dot" style="background:'+x[1]+'"></i>'+x[0]+'</h3>';
+  x[2].split(";").forEach(function(l,i){var p=l.split("|");xh+='<div class="ls lk'+(op?' open':'')+'" data-x="'+xi+'-'+i+'"><span class="num">'+(op?(i+1):'🔒')+'</span><span><div class="t">'+p[0]+'</div><div class="meta"><span>📖 '+p[1]+'</span></div></span>'+(op?'<span class="chev">›</span>':'')+'</div>'});xh+='</div>'});
+ $("xt").innerHTML=xh;
+ var ph="";if(!op)ph='<div class="note">🔒 Промпттор админ ачкандан кийин жеткиликтүү.</div>';
+ else allPr().forEach(function(p,i){ph+='<div class="pc"><b>'+esc(p[0])+'</b><pre>'+esc(p[1])+'</pre><button class="btn s g" data-cp="'+i+'">Көчүрүү</button></div>'});
+ $("pr").innerHTML=ph}
+function copy(t,b){try{navigator.clipboard.writeText(t).then(function(){b.textContent="Көчүрүлдү ✓"},function(){b.textContent="Белгилеп көчүрүңүз"})}catch(e){b.textContent="Белгилеп көчүрүңүз"}}
+$("pr").onclick=function(e){var i=e.target.dataset.cp;if(i!=null)copy(allPr()[i][1],e.target)};
+function openLesson(title,meta,body,prompt,id){
+ var h='<div class="hd"><h2>'+esc(title)+'</h2><button class="btn s g" id="cl">✕</button></div><p class="s">'+meta+'</p>'+body;
+ h+='<div class="pc"><b>Claude үчүн промпт</b><pre id="pt">'+esc(prompt)+'</pre><button class="btn s g" id="cpb">Көчүрүү</button></div>';
+ if(id){var d=me.done&&me.done[id];h+='<button class="btn w" id="dn">'+(d?'Белгини алып салуу':'Сабакты бүттүм ✓')+'</button>'}
+ $("lb").innerHTML=h;$("les").classList.add("on");
+ $("cl").onclick=function(){$("les").classList.remove("on")};$("cpb").onclick=function(e){copy(prompt,e.target)};
+ if(id)$("dn").onclick=async function(){var dd=Object.assign({},me.done||{});if(dd[id])delete dd[id];else dd[id]=1;
+  log(dd[id]?"lesson_done":"lesson_undo",id);try{await db.doc("users/"+me.id).update({done:dd})}catch(e){alert("Сакталган жок")}$("les").classList.remove("on")}}
+$("app").onclick=function(e){var b=e.target.closest(".ls");if(!b)return;if(b.classList.contains("lkd")){toast(b.querySelector(".meta").textContent.trim());return}var l=LS.filter(function(x){return x.id===b.dataset.id})[0],p=l.p;
+ var body='<div class="meta" style="margin-bottom:10px">'+(p[1]>0?'<span>📖 '+p[1]+' окуу материалы</span>':'')+(p[2]==1?'<span>▷ видео</span>':'')+'</div><p style="margin-bottom:8px">Максат: «'+esc(p[0])+'» темасын түшүнүп, практикада колдонуу.</p><b>Тапшырмалар</b><div class="chk"><input type="checkbox"> Теманы окуп чык</div><div class="chk"><input type="checkbox"> Мисалды өзүң жаз</div><div class="chk"><input type="checkbox"> Практикалык тапшырманы аткар</div>';
+ var ct=getLC(l.id);if(ct)body=renderC(ct)+body;log('open_lesson',p[0]);openLesson(p[0],(l.w+1)+'-жума · '+(l.i+1)+'-сабак',body,"Мага «"+p[0]+"» темасын жөнөкөй тилде, мисалдар менен түшүндүр. Анан 3 практикалык тапшырма бер.",l.id)};
+$("xt").onclick=function(e){var b=e.target.closest(".open");if(!b)return;var a=b.dataset.x.split("-"),x=X[a[0]],p=x[2].split(";")[a[1]].split("|");
+ var pr=EXTRA_PR[p[0]]||("«"+p[0]+"» темасын "+x[0]+" боюнча баштоочуга түшүндүр: мисал код жана 3 тапшырма менен.");
+ log('open_extra',p[0]);openLesson(p[0],x[0]+' · кошумча сабак',"<p style='margin-bottom:8px'>Бул сабак "+x[0]+" боюнча негизги курстан тышкары. Төмөнкү промптту Claude'га берип, сабакты практикада өтүңүз.</p>",pr,null)};
+$("lb").onclick=function(e){var b=e.target.closest("[data-run]");if(!b)return;var w=b.parentNode,t=w.querySelector("textarea"),f=w.querySelector("iframe"),l=t.dataset.l,c=t.value;if(l=="py"){runPy(c,w.querySelector(".po"),(w.querySelector(".stdin")||{}).value);log("run_code","py");return}f.style.display="block";
+ f.srcdoc=l=="js"?'<body style="font:14px monospace;margin:8px;color:#111"><pre id="o" style="white-space:pre-wrap"></pre><script>var o=document.getElementById("o");console.log=function(){o.textContent+=Array.prototype.slice.call(arguments).join(" ")+"\\n"};try{'+c+'}catch(e){o.textContent+="Ката: "+e.message}<\/script>':c;log("run_code",l)};
+$("go").onclick=function(){var f=document.querySelector("#app .ls:not(.done):not(.lkd)");if(f){f.scrollIntoView({block:"center"});f.click()}};
+$("th").onclick=function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":!matchMedia("(prefers-color-scheme: light)").matches;r.dataset.theme=d?"light":"dark";try{localStorage.setItem("fc_th",r.dataset.theme)}catch(e){}log("theme",r.dataset.theme)};
+
+/* ---- admin ---- */
+var atab="u",lsel="0-0",fresh=false,logsD=[],cf="",cmsg="",asub=false;
+function updCon(){var v=$("cv");if(!v)return;var f=cf.toLowerCase(),r=logsD.filter(function(x){return !f||(x.name+" "+x.a+" "+x.d).toLowerCase().indexOf(f)>-1});
+ v.innerHTML=(cmsg?'<div style="color:#ffd24a;white-space:pre-wrap">'+esc(cmsg)+'</div>':'')+(r.length?r.map(function(x){return '<div><span style="color:#6a737d">['+new Date(x.t).toLocaleString("ru-RU")+']</span> <span style="color:#5ad1ff">'+esc(x.name)+'</span> <span style="color:#2ecc71">'+esc(x.a)+'</span> '+esc(x.d)+'</div>'}).join(""):'<div style="color:#6a737d">Лог жок</div>')}
+$("adb").onclick=function(){if(!isAdm())return;if(!admOK){gate();return}$("adm").classList.add("on");log("admin_open","");
+ if(!asub){asub=true;
+  unsub.push(db.collection("users").onSnapshot(function(q){users=q.docs.map(function(d){return Object.assign({id:d.id},d.data())});if(atab=="u")drawAdm()}));
+  unsub.push(db.collection("logs").orderBy("t","desc").limit(200).onSnapshot(function(q){logsD=q.docs.map(function(d){return d.data()});updCon()}))}
+ drawAdm()};
+function drawAdm(){if(!$("adm").classList.contains("on")||!isAdm()||!admOK)return;
+ var keep={};Array.from($("ab").querySelectorAll("input[id],textarea[id],select[id]")).forEach(function(e){keep[e.id]=e.type=="checkbox"?e.checked:e.value});
+ var T={u:"Колдонуучулар ("+users.length+")",l:"Сабактар",s:"Жөндөөлөр",p:"Промпттор",c:"Консоль"};
+ var h='<div class="hd"><h2>Админ панель</h2><button class="btn s g" id="ac">✕</button></div><div class="tabs" id="at2" style="flex-wrap:wrap">'+Object.keys(T).map(function(k){return '<button data-t="'+k+'" class="'+(atab==k?"on":"")+'">'+T[k]+'</button>'}).join("")+'</div>';
+ if(atab=="u"){users.slice().sort(function(a,b){return b.created-a.created}).forEach(function(u){
+  h+='<div class="row"><div class="g1"><b>'+esc(u.name)+'</b>'+(u.role==="admin"?' 👑':'')+'<small>'+esc(u.method==="email"?u.contact:"+"+u.contact)+' · '+Object.keys(u.done||{}).length+' сабак</small></div>'+
+  '<button class="btn s '+(u.unlocked?'':'g')+'" data-a="ul" data-u="'+u.id+'">'+(u.unlocked?'🔓 Ачык':'🔒 Жабык')+'</button>'+'<button class="btn s '+(u.openAll?'':'g')+'" data-a="oa" data-u="'+u.id+'">'+(u.openAll?'Бардык сабак ачык':'Күн боюнча')+'</button>'+
+  (u.id!==me.id?'<button class="btn s g" data-a="rl" data-u="'+u.id+'">'+(u.role==="admin"?'Админди алуу':'Админ кылуу')+'</button><button class="btn s r" data-a="del" data-u="'+u.id+'">Өчүрүү</button>':'')+'</div>'})}
+ if(atab=="l")h+='<select id="ls">'+LS.map(function(l){return '<option value="'+l.id+'">'+(l.w+1)+'-жума · '+(l.i+1)+'. '+esc(l.p[0])+(getLC(l.id)?" ✓":"")+'</option>'}).join("")+'</select><textarea id="lt" style="min-height:260px;font-family:monospace;font-size:14px" placeholder="## Аталыш"></textarea><button class="btn" data-a="sl">Сактоо</button> <button class="btn g" data-a="dl">Баштапкы текстке кайтуу</button><p class="s" style="margin-top:10px">## — аталыш; ~~~html же ~~~js … ~~~ — иштей турган код; `…` — сап ичиндеги код. ✓ — мазмуну бар сабак.</p>';
+ if(atab=="s")h+='<div class="chk"><input type="checkbox" id="ud"><label for="ud">Күнүнө 1 жаңы сабак (өчүрсөңүз — бардык сабак ачык)</label></div><div class="chk"><input type="checkbox" id="ua"><label for="ua">Кошумча сабактарды бардыгы үчүн ачуу</label></div><p class="s">Өчүк болсо, ар бир колдонуучуга өзүнчө ачсаңыз болот.</p>';
+ if(atab=="p"){h+='<input id="pn" placeholder="Промпттун аталышы"><textarea id="px" placeholder="Промпттун тексти"></textarea><button class="btn" data-a="ap">Промпт кошуу</button>';
+  extraPr.forEach(function(p){h+='<div class="row"><div class="g1"><b>'+esc(p[0])+'</b><small>'+esc(p[1].slice(0,80))+'…</small></div><button class="btn s r" data-a="dp" data-u="'+p[2]+'">Өчүрүү</button></div>'})}
+ if(atab=="c")h+='<div class="con" id="cv"></div><input id="ci" placeholder="help — буйруктар" autocomplete="off" autocapitalize="off">';
+ $("ab").innerHTML=h;
+ Object.keys(keep).forEach(function(k){var e=$(k);if(!e||(fresh&&k=="lt"))return;if(e.type=="checkbox")e.checked=keep[k];else e.value=keep[k]});
+ if(atab=="l"){$("ls").value=lsel;if(fresh||keep.lt===undefined)$("lt").value=dbL[lsel]||LC[lsel]||""}
+ if(atab=="s"){$("ua").checked=!!gl.unlockAll;$("ud").checked=gl.daily!==false}
+ if(atab=="c")updCon();
+ $("ac").onclick=function(){$("adm").classList.remove("on")}}
+$("ab").onclick=async function(e){var t=e.target,a=t.dataset.a,uid=t.dataset.u;
+ if(t.parentNode&&t.parentNode.id==="at2"&&t.dataset.t){atab=t.dataset.t;drawAdm();return}
+ if(!a||!isAdm()||!admOK)return;var u=users.filter(function(x){return x.id===uid})[0];
+ try{
+  if(a==="oa"){await db.doc("users/"+uid).update({openAll:!u.openAll});log("admin_openall",u.name+" → "+!u.openAll)}
+  if(a==="ul"){await db.doc("users/"+uid).update({unlocked:!u.unlocked});log("admin_unlock",u.name+" → "+!u.unlocked)}
+  if(a==="rl"){if(u.role==="admin"&&users.filter(function(x){return x.role==="admin"}).length<2){alert("Соңку админди алууга болбойт");return}await db.doc("users/"+uid).update({role:u.role==="admin"?"user":"admin"});log("admin_role",u.name)}
+  if(a==="del"&&u&&confirm("Өчүрөбүзбү: "+u.name+"?")){await db.doc("users/"+uid).delete();log("admin_delete",u.name)}
+  if(a==="ap"){var n=$("pn").value.trim(),x=$("px").value.trim();if(n&&x){await db.collection("prompts").doc("p"+Date.now()).set({title:n,text:x});$("pn").value="";$("px").value="";log("admin_prompt_add",n)}}
+  if(a==="dp")await db.doc("prompts/"+uid).delete();
+  if(a==="sl"){var tx=$("lt").value.trim();if(tx){await db.doc("lessons/"+lsel).set({text:tx});log("admin_lesson_save",lsel);t.textContent="Сакталды ✓"}}
+  if(a==="dl"){await db.doc("lessons/"+lsel).delete();log("admin_lesson_reset",lsel);fresh=true;drawAdm();fresh=false}
+ }catch(err){alert("Ката: "+(err.message||err))}};
+$("ab").onchange=async function(e){var i=e.target.id;
+ if(i==="ls"){lsel=e.target.value;fresh=true;drawAdm();fresh=false}
+ if(i==="ud"&&isAdm()&&admOK){try{await db.doc("settings/global").set(Object.assign({},gl,{daily:e.target.checked}));log("admin_daily",e.target.checked)}catch(err){alert("Ката")}}
+ if(i==="ua"&&isAdm()&&admOK){try{await db.doc("settings/global").set(Object.assign({},gl,{unlockAll:e.target.checked}));log("admin_unlock_all",e.target.checked)}catch(err){alert("Ката")}}};
+$("ab").onkeydown=async function(e){if(e.target.id!=="ci"||e.key!=="Enter")return;var v=e.target.value.trim();e.target.value="";if(!v)return;
+ var a=v.split(/\s+/),c=a[0].toLowerCase(),r=a.slice(1).join(" "),f=function(n){return users.filter(function(u){return u.name.toLowerCase().indexOf(n.toLowerCase())>-1})[0]};
+ try{
+ if(c==="help")cmsg="help · users · whoami · filter <текст> · filter (тазалоо) · unlock <аты> · lock <аты> · clear";
+ else if(c==="users")cmsg=users.map(function(u){return u.name+" · "+u.role+" · "+u.method+" · "+Object.keys(u.done||{}).length+" сабак"}).join("\n");
+ else if(c==="whoami")cmsg=me.name+" ("+me.role+")";
+ else if(c==="filter"){cf=r;cmsg=r?"Чыпка: "+r:"Чыпка алынды"}
+ else if(c==="unlock"||c==="lock"){var u=f(r);if(!u)cmsg="Табылган жок: "+r;else{await db.doc("users/"+u.id).update({unlocked:c==="unlock"});cmsg=u.name+": "+c}}
+ else if(c==="clear"){if(confirm("Бардык логдорду өчүрөбүзбү?")){var n=0,q;do{q=await db.collection("logs").limit(100).get();await Promise.all(q.docs.map(function(d){return db.doc("logs/"+d.id).delete()}));n+=q.docs.length}while(q.docs.length);cmsg="Өчүрүлдү: "+n}else cmsg="Жокко чыгарылды"}
+ else cmsg="Белгисиз буйрук. help деп жазыңыз.";
+ }catch(err){cmsg="Ката: "+(err.message||err)}
+ if(c!=="clear")log("console_cmd",v);updCon()};
+document.addEventListener("click",function(e){if(!me||e.target.closest("#adm"))return;var b=e.target.closest("button,a");if(!b||b.dataset.id||b.dataset.x||b.dataset.run)return;var t=(b.textContent||"").trim().slice(0,40);if(t)log("click",t)});
+/* ---- boot ---- */
+(async function(){
+ try{var c=await claude.use("db");db=c}catch(e){db=null}
+ if(!db){$("er").textContent="База данных ушул көрүнүштө жеткиликсиз. Баракты claude.ai аркылуу ачыңыз.";return}
+ try{var th=localStorage.getItem("fc_th");if(th)document.documentElement.dataset.theme=th}catch(e){}
+ var s=sget();if(s){try{var d=await db.doc("users/"+s).get();if(d.exists){me=Object.assign({id:s},d.data());start()}}catch(e){}}
+})();
+</script>
+</body>
+</html>
